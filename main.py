@@ -1,16 +1,15 @@
 """Your Fridge's Funniest One-Line Complaint About You.
 
 Writes exactly one line (1-280 characters) to /output/entry.txt.
-Chosen from 35 variants by pairwise judging against the published
-criteria, in order: funny, human, original.
+Push line chosen from 48 fresh variants by tournament vs the bombed
+blind1 line and generic controls: the fridge keeps the owner's cake
+secret and the salad bought for witnesses.
 """
 import os
 
 ENTRY = (
-    "You open me at 2 a.m. like I'll have new options, stare at the "
-    "same cheese for a full minute, then close me as if I've failed "
-    "an audition. I am a fridge, not a streaming service refreshing "
-    "its catalogue."
+    "I'm not cold, I'm just tired of keeping your secrets: the third "
+    "slice of cake and the salad you bought for witnesses."
 )
 
 
