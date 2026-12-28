@@ -6,9 +6,10 @@ answer to something were shelved between the eggs and the leftovers.
 Beat one is that stare, mistaken for a question. Beat two is the
 fridge's whole inventory of a reply — cheese, and consequences — an
 alliterative pair that names the snack and the shame in one breath,
-landing the punchline on the final word: consequences. No salad, no
-witnesses; just a tired appliance that has seen this exact visit
-before and knows how it ends.
+landing the punchline on the final word: consequences. The semicolon
+is the hinge — the owner's hopeful question on one side, the fridge's
+deadpan inventory on the other. No salad, no witnesses; just a tired
+appliance that has seen this exact visit before and knows how it ends.
 
 Writes exactly that one line, UTF-8 with a trailing newline, to
 entry.txt in the output directory (/output by default, or
